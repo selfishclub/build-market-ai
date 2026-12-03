@@ -1,6 +1,6 @@
 ---
 name: trend-research
-description: 코어에 맞춘 스레드 · 트렌드 리서치를 타입 A~D 중 하나로 진행한다. Aside(aside-browser)로 찾고 해석하고, ego lite(ego-browser)로 숫자 · 날짜 · 화면을 모아 확인한 뒤 my-team/research/에 남기고 core.md의 「고객 언어」를 채운다. "리서치", "트렌드", "스레드 조사", "경쟁사 보기", "2번 블록" 같은 말에 쓴다.
+description: 코어에 맞춘 스레드 · 트렌드 리서치를 타입 A~D 중 하나로 진행한다. Aside(aside-browser)로 찾고 해석하고, ego lite(ego-browser)로 숫자 · 날짜 · 화면을 모아 확인한 뒤 my-team/research/에 남기고 core.md의 「고객 언어」를 채운다. "리서치", "트렌드", "스레드 조사", "경쟁사 보기", "트렌드도 볼래" 같은 말에 쓴다. 2번 블록(가상 고객 인터뷰)을 마친 뒤 고르는 선택 과제다.
 ---
 
 # 스레드 · 트렌드 리서치

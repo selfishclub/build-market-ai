@@ -9,13 +9,16 @@
 
 | 번호 | 블록 | 스킬 |
 |---|---|---|
-| 1 | 창업팀 코어 | `startup-core` |
+| 1 | GTM 코어 | `startup-core` |
 | 2 | 가상 고객 인터뷰 | `virtual-customer-feedback-qa` |
-| 2+ | (선택) 스레드 · 트렌드 참고 | `trend-research` |
-| 3 | 랜딩 만들고 공개 → 가상 고객에게 보여 주기 | `landing-build` → `virtual-customer-feedback-qa` |
-| 4 | 콘텐츠 | `content-os` |
-| 5 | 측정 | `measure-loop` |
-| 6 | 운영 OS | `ops-os-prd` |
+| 3 | 오퍼 · 랜딩 만들고 공개 → 가상 고객에게 보여 주기 | `landing-build` → `virtual-customer-feedback-qa` |
+| 4 | 알리기 — SNS 중심, 오픈 카톡방은 서브 | `content-os` |
+| 5 | 측정 — 리드 수 | `measure-loop` |
+| 6 | 이어 가기 — 웰컴 · 후속 메시지 | `welcome-crm` |
+| + | (선택) 스레드 · 트렌드 참고 | `trend-research` |
+| + | (선택) 운영 OS | `ops-os-prd` |
+
+오늘의 목표는 **첫 리드 1명**이다. 리드 = 우리가 주는 것(오퍼)을 받으려고 연락처를 남긴 사람.
 
 ## 2번 블록 — 가상 고객 인터뷰
 
